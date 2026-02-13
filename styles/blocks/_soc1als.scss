@@ -1,0 +1,28 @@
+@use '../helpers' as *;
+
+.soc1als{
+  &__list{
+    display: flex;
+    column-gap: rem(20);
+
+    @include laptop{
+      column-gap: rem(14);
+    };
+  }
+
+  &__item{
+    display: flex;
+  }
+
+  &__link{
+
+    @include square(24);
+
+    color: var(--color-white);
+
+    @include laptop{
+      @include square(20);
+    }
+  }
+}
+
