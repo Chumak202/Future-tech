@@ -991,8 +991,4 @@ a[aria-label]::after, button[aria-label]::after {
   }
 }
 
-header, footer {
-  display: none !important;
-}
-
 /*# sourceMappingURL=main.css.map */
